@@ -1,0 +1,101 @@
+
+.myMainCard {
+  background-color: rgb(250, 245, 223);
+  width: 300px;
+  margin: 50px;
+  border-radius: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  box-shadow: 12px 12px 20px 1px rgba(117, 110, 110, 0.75);
+  align-items: center;
+}
+.myMainCard:hover {
+  transform: translateY(-0.0001px);
+}
+
+.productImage {
+  padding-top: 5px;
+  width: 100%;
+  transition: 1s;
+}
+
+.productImage:hover {
+  transform: scale(1.01);
+  opacity: 0.8;
+}
+.cardTitle {
+  margin-top: 10px;
+  font-size: x-large;
+  color: #6b1f03;
+}
+.product-description {
+  margin-bottom: 10px;
+  margin-left: 60px;
+  margin-right: 40px;
+  font-size: medium;
+  color: #992e07;
+}
+.size {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin: 15px 0;
+}
+.size span {
+  width: 50px;
+  height: 50px;
+  border-radius: 20%;
+  font-size: 0.99rem;
+  font-weight: bold;
+  color: #333;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  padding: 2px;
+  text-align: center;
+} 
+.size1 {
+  background-color: #a8e6cf;
+}
+.size2 {
+  background-color: #dcedc1;
+}
+.size3 {
+  background-color: #ffd3b6;
+}
+.size4 {
+  background-color: #ffaaa5;
+}
+
+.button-group {
+  margin: 10px;
+}
+
+.btn {
+  padding: 12px;
+  font-size: 1rem;
+  font-weight: bold;
+  border: 1px solid #992e07;
+  border-radius: 30px;
+  background-color: transparent;
+  color: #992e07;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #992e07;
+  color: #fff;
+}
+
+.favorite-btn {
+  top: 15px;
+  right: 15px;
+  background: rgba(255, 255, 255, 0.8);
+  border: none;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 1rem;
+}
